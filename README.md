@@ -7,7 +7,7 @@
 </a>
 
 <picture>
-  <img alt="Arya's animated GitHub contribution grid" src="https://raw.githubusercontent.com/arya-rapyder/arya-rapyder/main/github-jet.svg?v=1796433204695" width="100%">
+  <img alt="Arya's animated GitHub contribution grid" src="https://raw.githubusercontent.com/arya-rapyder/arya-rapyder/main/github-jet.svg?v=1796516803571" width="100%">
 </picture>
 
 <!-- Regenerate the contribution grid with: GH_USERNAME=arya-rapyder GH_TOKEN=<token> node generate.mjs -->
