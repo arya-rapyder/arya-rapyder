@@ -50,7 +50,7 @@
 <!-- Retro Arcade Top HUD -->
 <g id="arcade-hud">
   <!-- ACTIVITY SIGNAL -->
-  <text x="24" y="32"><tspan class="hud-label-gold">SIGNAL: </tspan><tspan class="hud-val-gold">174 ACTIVE DAYS</tspan></text>
+  <text x="24" y="32"><tspan class="hud-label-gold">SIGNAL: </tspan><tspan class="hud-val-gold">176 ACTIVE DAYS</tspan></text>
 
   <!-- RANK / LEVEL -->
   <text x="320" y="32"><tspan class="hud-label-cyan">IDENT: </tspan><tspan class="hud-val-cyan">TECH ENTHUSIAST</tspan></text>
@@ -220,10 +220,7 @@
   <rect x="374" y="178" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-04-10</title></rect>
   <rect x="374" y="196" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-04-11</title></rect>
   <rect x="392" y="88" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-04-12</title></rect>
-  <rect x="392" y="106" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35">
-    <animate attributeName="fill" dur="18s" repeatCount="indefinite" values="#FB7185; #FB7185; #FB7185; #FFFFFF; #38BDF8; #FB7185; #FB7185; #FB7185; #FFFFFF; #38BDF8; #FB7185; #FB7185; #FB7185" keyTimes="0.0000; 0.0001; 0.1706; 0.1846; 0.1926; 0.1966; 0.5000; 0.8014; 0.8154; 0.8234; 0.8274; 0.9999; 1.0000"/>
-    <title>8 power units on 2026-04-13</title>
-  </rect>
+  <rect x="392" y="106" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>8 power units on 2026-04-13</title></rect>
   <rect x="392" y="124" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-04-14</title></rect>
   <rect x="392" y="142" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-04-15</title></rect>
   <rect x="392" y="160" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-04-16</title></rect>
@@ -445,10 +442,10 @@
   <rect x="914" y="124" width="14" height="14" rx="2.5" fill="#EF4444" stroke="#FB7185" stroke-width="0.35"><title>5 power units on 2026-11-03</title></rect>
   <rect x="914" y="142" width="14" height="14" rx="2.5" fill="#EF4444" stroke="#FB7185" stroke-width="0.35"><title>4 power units on 2026-11-04</title></rect>
   <rect x="914" y="160" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-11-05</title></rect>
-  <rect x="914" y="178" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>7 power units on 2026-11-06</title></rect>
+  <rect x="914" y="178" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>12 power units on 2026-11-06</title></rect>
   <rect x="914" y="196" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-11-07</title></rect>
   <rect x="932" y="88" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-11-08</title></rect>
-  <rect x="932" y="106" width="14" height="14" rx="2.5" fill="#EF4444" stroke="#FB7185" stroke-width="0.35"><title>5 power units on 2026-11-09</title></rect>
+  <rect x="932" y="106" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>7 power units on 2026-11-09</title></rect>
   <rect x="932" y="124" width="14" height="14" rx="2.5" fill="#0891B2" stroke="#FB7185" stroke-width="0.35"><title>2 power units on 2026-11-10</title></rect>
   <rect x="932" y="142" width="14" height="14" rx="2.5" fill="#0891B2" stroke="#FB7185" stroke-width="0.35"><title>3 power units on 2026-11-11</title></rect>
   <rect x="932" y="160" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>23 power units on 2026-11-12</title></rect>
@@ -459,7 +456,7 @@
     <animate attributeName="fill" dur="18s" repeatCount="indefinite" values="#FB7185; #FB7185; #FB7185; #FFFFFF; #38BDF8; #FB7185; #FB7185; #FB7185; #FFFFFF; #38BDF8; #FB7185; #FB7185; #FB7185" keyTimes="0.0000; 0.0001; 0.3622; 0.3762; 0.3842; 0.3882; 0.5000; 0.6098; 0.6238; 0.6318; 0.6358; 0.9999; 1.0000"/>
     <title>37 power units on 2026-11-16</title>
   </rect>
-  <rect x="950" y="124" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>9 power units on 2026-11-17</title></rect>
+  <rect x="950" y="124" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>12 power units on 2026-11-17</title></rect>
   <rect x="950" y="142" width="14" height="14" rx="2.5" fill="#EF4444" stroke="#FB7185" stroke-width="0.35"><title>6 power units on 2026-11-18</title></rect>
   <rect x="950" y="160" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>23 power units on 2026-11-19</title></rect>
   <rect x="950" y="178" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>9 power units on 2026-11-20</title></rect>
@@ -493,18 +490,21 @@
   <rect x="1022" y="124" width="14" height="14" rx="2.5" fill="#EF4444" stroke="#FB7185" stroke-width="0.35"><title>4 power units on 2026-12-15</title></rect>
   <rect x="1022" y="142" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>19 power units on 2026-12-16</title></rect>
   <rect x="1022" y="160" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>32 power units on 2026-12-17</title></rect>
-  <rect x="1022" y="178" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>28 power units on 2026-12-18</title></rect>
+  <rect x="1022" y="178" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>31 power units on 2026-12-18</title></rect>
   <rect x="1022" y="196" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-12-19</title></rect>
   <rect x="1040" y="88" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-12-20</title></rect>
-  <rect x="1040" y="106" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>40 power units on 2026-12-21</title></rect>
+  <rect x="1040" y="106" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>42 power units on 2026-12-21</title></rect>
   <rect x="1040" y="124" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>14 power units on 2026-12-22</title></rect>
-  <rect x="1040" y="142" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>44 power units on 2026-12-23</title></rect>
-  <rect x="1040" y="160" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>7 power units on 2026-12-24</title></rect>
+  <rect x="1040" y="142" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>52 power units on 2026-12-23</title></rect>
+  <rect x="1040" y="160" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35"><title>9 power units on 2026-12-24</title></rect>
   <rect x="1040" y="178" width="14" height="14" rx="2.5" fill="#0891B2" stroke="#FB7185" stroke-width="0.35"><title>2 power units on 2026-12-25</title></rect>
   <rect x="1040" y="196" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-12-26</title></rect>
-  <rect x="1058" y="88" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-12-27</title></rect>
-  <rect x="1058" y="106" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
-  <rect x="1058" y="124" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
+  <rect x="1058" y="88" width="14" height="14" rx="2.5" fill="#164E63" stroke="#FB7185" stroke-width="0.35"><title>1 power units on 2026-12-27</title></rect>
+  <rect x="1058" y="106" width="14" height="14" rx="2.5" fill="#FB7185" stroke="#FB7185" stroke-width="0.35">
+    <animate attributeName="fill" dur="18s" repeatCount="indefinite" values="#FB7185; #FB7185; #FB7185; #38BDF8; #FB7185; #FFFFFF; #FB7185; #FFFFFF; #FB7185; #38BDF8; #FB7185; #FB7185; #FB7185" keyTimes="0.0000; 0.0001; 0.4860; 0.4990; 0.4999; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.5120; 0.9999; 1.0000"/>
+    <title>16 power units on 2026-12-28</title>
+  </rect>
+  <rect x="1058" y="124" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on 2026-12-29</title></rect>
   <rect x="1058" y="142" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
   <rect x="1058" y="160" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
   <rect x="1058" y="178" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
@@ -513,11 +513,6 @@
 
 <!-- Holographic Target Acquisition Lock Brackets -->
 <g id="target-lock-brackets">
-  <g class="lock-bracket" opacity="0">
-    <path d="M389 107 V103 H393 M405 103 H409 V107 M409 119 V123 H405 M393 123 H389 V119" fill="none" stroke="#FACC15" stroke-width="1.5"/>
-    <circle cx="399" cy="113" r="2" fill="#FACC15"/>
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.1706; 0.1726; 0.1846; 0.1926; 0.5000; 0.8014; 0.8034; 0.8154; 0.8234; 0.9999; 1.0000"/>
-  </g>
   <g class="lock-bracket" opacity="0">
     <path d="M461 161 V157 H465 M477 157 H481 V161 M481 173 V177 H477 M465 177 H461 V173" fill="none" stroke="#FACC15" stroke-width="1.5"/>
     <circle cx="471" cy="167" r="2" fill="#FACC15"/>
@@ -553,18 +548,16 @@
     <circle cx="1011" cy="131" r="2" fill="#FACC15"/>
     <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3968; 0.3988; 0.4108; 0.4188; 0.5000; 0.5752; 0.5772; 0.5892; 0.5972; 0.9999; 1.0000"/>
   </g>
+  <g class="lock-bracket" opacity="0">
+    <path d="M1055 107 V103 H1059 M1071 103 H1075 V107 M1075 119 V123 H1071 M1059 123 H1055 V119" fill="none" stroke="#FACC15" stroke-width="1.5"/>
+    <circle cx="1065" cy="113" r="2" fill="#FACC15"/>
+    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4860; 0.4880; 0.4990; 0.5000; 0.5002; 0.5004; 0.5006; 0.5021; 0.5080; 0.9999; 1.0000"/>
+  </g>
 </g>
 
 
 <!-- World-Space High-Intensity Precision Railgun Lances -->
 <g id="world-space-railguns">
-  <g class="railgun-lance" opacity="0">
-    <line x1="395.5" y1="256" x2="395.5" y2="113" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="395.5" y1="256" x2="395.5" y2="113" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
-    <line x1="402.5" y1="256" x2="402.5" y2="113" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="402.5" y1="256" x2="402.5" y2="113" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.1836; 0.1846; 0.1926; 0.1946; 0.5000; 0.8144; 0.8154; 0.8234; 0.8254; 0.9999; 1.0000"/>
-  </g>
   <g class="railgun-lance" opacity="0">
     <line x1="467.5" y1="256" x2="467.5" y2="167" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
     <line x1="467.5" y1="256" x2="467.5" y2="167" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
@@ -614,20 +607,18 @@
     <line x1="1014.5" y1="256" x2="1014.5" y2="131" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
     <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4098; 0.4108; 0.4188; 0.4208; 0.5000; 0.5882; 0.5892; 0.5972; 0.5992; 0.9999; 1.0000"/>
   </g>
+  <g class="railgun-lance" opacity="0">
+    <line x1="1061.5" y1="256" x2="1061.5" y2="113" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="1061.5" y1="256" x2="1061.5" y2="113" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="1068.5" y1="256" x2="1068.5" y2="113" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="1068.5" y1="256" x2="1068.5" y2="113" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
+    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.4999; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.5100; 0.9999; 1.0000"/>
+  </g>
 </g>
 
 
 <!-- Crisp Shockwave Detonations on Struck Cells -->
 <g id="explosive-impacts">
-  <g class="explosive-impact">
-    <circle cx="399" cy="113" r="0" fill="none" stroke="#FACC15" stroke-width="1.8" class="shockwave-primary" opacity="0">
-      <animate attributeName="r" dur="18s" repeatCount="indefinite" values="0; 0; 0; 3; 14; 0; 0; 3; 14; 0; 0" keyTimes="0.0000; 0.0001; 0.1836; 0.1846; 0.1926; 0.5000; 0.8144; 0.8154; 0.8234; 0.9999; 1.0000"/>
-      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.1836; 0.1846; 0.1926; 0.5000; 0.8144; 0.8154; 0.8234; 0.9999; 1.0000"/>
-    </circle>
-    <circle cx="399" cy="113" r="4" fill="#FFFFFF" opacity="0">
-      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.1836; 0.1846; 0.1926; 0.5000; 0.8144; 0.8154; 0.8234; 0.9999; 1.0000"/>
-    </circle>
-  </g>
   <g class="explosive-impact">
     <circle cx="471" cy="167" r="0" fill="none" stroke="#FACC15" stroke-width="1.8" class="shockwave-primary" opacity="0">
       <animate attributeName="r" dur="18s" repeatCount="indefinite" values="0; 0; 0; 3; 14; 0; 0; 3; 14; 0; 0" keyTimes="0.0000; 0.0001; 0.2077; 0.2087; 0.2167; 0.5000; 0.7903; 0.7913; 0.7993; 0.9999; 1.0000"/>
@@ -689,6 +680,15 @@
     </circle>
     <circle cx="1011" cy="131" r="4" fill="#FFFFFF" opacity="0">
       <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4098; 0.4108; 0.4188; 0.5000; 0.5882; 0.5892; 0.5972; 0.9999; 1.0000"/>
+    </circle>
+  </g>
+  <g class="explosive-impact">
+    <circle cx="1065" cy="113" r="0" fill="none" stroke="#FACC15" stroke-width="1.8" class="shockwave-primary" opacity="0">
+      <animate attributeName="r" dur="18s" repeatCount="indefinite" values="0; 0; 0; 14; 3; 0; 3; 0; 14; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.9999; 1.0000"/>
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 0; 1; 0; 1; 0; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.9999; 1.0000"/>
+    </circle>
+    <circle cx="1065" cy="113" r="4" fill="#FFFFFF" opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 0; 1; 0; 1; 0; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.9999; 1.0000"/>
     </circle>
   </g>
 </g>
